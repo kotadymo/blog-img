@@ -87,3 +87,7 @@ python convert_to_webp.py --extensions .png --quality 90 --overwrite
 ```powershell
 python convert_to_webp.py --help
 ```
+
+```
+python convert_to_webp.py --delete-originals --quality 80
+```
