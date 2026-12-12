@@ -1,4 +1,5 @@
 episode	status	attempts	file
+001	passed	1	qc/images/qc-001.webp
 002	passed	1	qc/images/qc-002.webp
 003	passed	1	qc/images/qc-003.webp
 004	passed	1	qc/images/qc-004.webp
