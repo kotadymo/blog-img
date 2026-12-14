@@ -67,10 +67,10 @@
       "learning_theme": "意思決定に関わる人と、その結果に影響を受ける人をどう見つけるか。関係者の役割、利害、影響を具体例で学びます。",
       "image_title": "【BABOK】ステークホルダーとは？利害・影響・役割を理解する｜誰のために願いをかなえるの？【007】",
       "image_filename": "babok-007.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "誰のために願いをかなえるの？を象徴する王国の窓口と青いランプの精、馬木まき。16:9、映画ロゴなし。"
     },
     {
