@@ -211,10 +211,10 @@
       "learning_theme": "10.18 文書分析、10.31 観察、10.45 調査票",
       "image_title": "【BABOK】観察・文書分析・調査票で業務の事実を集める｜市場を歩いて問題を探そう！【019】",
       "image_filename": "babok-019.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "市場を歩いて問題を探そう！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
