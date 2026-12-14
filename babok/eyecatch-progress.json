@@ -655,10 +655,10 @@
       "learning_theme": "8.3 ソリューション限界",
       "image_title": "【BABOK】ソリューション限界｜内部の欠陥・制約・性能不足を特定する｜魔法にも限界があります！【056】",
       "image_filename": "babok-056.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
-      "regeneration_count": 0,
-      "github_status": "not_committed",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
+      "regeneration_count": 1,
+      "github_status": "included_in_commit",
       "cover_idea": "魔法にも限界があります！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
