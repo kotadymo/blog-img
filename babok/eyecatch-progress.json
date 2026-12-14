@@ -379,10 +379,10 @@
       "learning_theme": "10.4 ベンチマーキング・市場分析、10.46 SWOT分析",
       "image_title": "【BABOK】SWOT分析とベンチマーキング｜内部・外部要因を比較する｜王国の強みと弱みを調べよう【033】",
       "image_filename": "babok-033.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国の強みと弱みを調べようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
@@ -391,10 +391,10 @@
       "learning_theme": "10.40 根本原因分析、能力4 問題解決",
       "image_title": "【BABOK】根本原因分析｜5Why・因果図・証拠による仮説検証｜貧困の本当の原因を探せ！【034】",
       "image_filename": "babok-034.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "貧困の本当の原因を探せ！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
