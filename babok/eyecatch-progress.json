@@ -187,10 +187,10 @@
       "learning_theme": "4.1、10.29 マインドマップ",
       "image_title": "【BABOK】引き出し準備｜目的・対象・質問・資料を計画する｜ジャスミンに何を聞けばいい？【017】",
       "image_filename": "babok-017.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "ジャスミンに何を聞けばいい？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
