@@ -739,10 +739,10 @@
       "learning_theme": "アジャイル視点の範囲・役割・方法・タスクへの影響",
       "image_title": "【BABOK】アジャイル視点のビジネスアナリシス｜反復・価値・フィードバック｜少しずつ王国を変えてみよう【063】",
       "image_filename": "babok-063.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "少しずつ王国を変えてみようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
