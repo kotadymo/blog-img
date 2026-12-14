@@ -31,10 +31,10 @@
       "learning_theme": "ニーズ、要求、デザイン、NEED-01草案",
       "image_title": "【BABOK】ニーズと要求の違いを解説｜要望をそのまま要件にしない｜王子になりたい本当の理由は？【004】",
       "image_filename": "babok-004.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王子の衣装と市場の申請書を見比べて考える馬木まき。16:9、映画ロゴなし。"
     },
     {
