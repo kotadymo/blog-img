@@ -823,10 +823,10 @@
       "learning_theme": "全体系の関係、資格別学習経路、DMBOK接続",
       "image_title": "【BABOK】BABOK総復習｜実務への適用・ECBA学習ロードマップ・DMBOK接続｜魔法がなくても問題は解決できる！【070】",
       "image_filename": "babok-070.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "魔法がなくても問題は解決できる！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     }
   ]
