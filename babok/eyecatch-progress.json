@@ -247,10 +247,10 @@
       "learning_theme": "4.4、能力20 文章コミュニケーション、能力29 コミュニケーションツール、新ECBA 7.1",
       "image_title": "【BABOK】ビジネスアナリシス情報の伝達｜相手別の形式と理解確認｜王様と市民では説明が違う？【022】",
       "image_filename": "babok-022.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王様と市民では説明が違う？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
