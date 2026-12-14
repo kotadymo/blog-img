@@ -19,10 +19,10 @@
       "learning_theme": "BACCM、新ECBA 1.2",
       "image_title": "【BABOK】BACCMとは？ビジネスアナリシスの6つの基本概念｜魔法のランプで学ぶ6つの基本概念【003】",
       "image_filename": "babok-003.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "六つの宝石を並べた巻物を前に考える馬木まきとランプの精。16:9、映画ロゴなし。"
     },
     {
