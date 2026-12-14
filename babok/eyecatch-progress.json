@@ -619,10 +619,10 @@
       "learning_theme": "7.1〜7.6統合、英語版ECBA活動 8.3",
       "image_title": "【BABOK】要求アナリシスとデザイン定義の総合演習｜整合・承認・未解決事項｜ついに王国の改善案が完成！【053】",
       "image_filename": "babok-053.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "ついに王国の改善案が完成！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
