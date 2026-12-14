@@ -271,10 +271,10 @@
       "learning_theme": "10.10 協働ゲーム、10.21 フォーカスグループ",
       "image_title": "【BABOK】協働ゲーム・フォーカスグループ・ペルソナの使い分け｜言葉にならない願いを見つけよう【024】",
       "image_filename": "babok-024.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "言葉にならない願いを見つけようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
