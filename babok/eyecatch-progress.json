@@ -259,10 +259,10 @@
       "learning_theme": "4.5、能力23 リーダーシップ、24 チームワーク、25 交渉と対立解消、新ECBA 7.3",
       "image_title": "【BABOK】協働管理と対立解消｜交渉・合意・エスカレーション｜意見が対立してしまいました！【023】",
       "image_filename": "babok-023.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "意見が対立してしまいました！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
