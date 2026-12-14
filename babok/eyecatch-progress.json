@@ -559,10 +559,10 @@
       "learning_theme": "7.3、英語版ECBA活動 5.2",
       "image_title": "【BABOK】要求妥当性確認｜ニーズ・価値・関係者の利害との整合｜それは本当に必要な願いですか？【048】",
       "image_filename": "babok-048.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "それは本当に必要な願いですか？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
