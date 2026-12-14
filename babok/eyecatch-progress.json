@@ -763,10 +763,10 @@
       "learning_theme": "10.13 データフロー図、10.24 インターフェース分析、新ECBA 9.3",
       "image_title": "【BABOK】IT視点のビジネスアナリシス｜DFD・インターフェース・統合・セキュリティ｜王国のITシステムを設計しよう【065】",
       "image_filename": "babok-065.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国のITシステムを設計しようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
