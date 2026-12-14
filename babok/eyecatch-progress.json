@@ -583,10 +583,10 @@
       "learning_theme": "10.49 ベンダー評価、能力16 ソリューション知識",
       "image_title": "【BABOK】デザインオプション｜内製・外製・ベンダー評価と制約｜魔法を使わない方法も考えよう！【050】",
       "image_filename": "babok-050.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "魔法を使わない方法も考えよう！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
