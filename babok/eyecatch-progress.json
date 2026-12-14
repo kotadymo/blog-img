@@ -307,10 +307,10 @@
       "learning_theme": "5.3、10.33 優先順位付け、新ECBA 5.4",
       "image_title": "【BABOK】要求の優先順位付け｜価値・リスク・依存・緊急度｜3つしか願えないなら何を選ぶ？【027】",
       "image_filename": "babok-027.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "3つしか願えないなら何を選ぶ？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
