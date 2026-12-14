@@ -43,10 +43,10 @@
       "learning_theme": "チェンジ、変化影響メモ、移行",
       "image_title": "【BABOK】チェンジとは？現状・将来状態・移行を理解する｜王国を変えるとはどういうこと？【005】",
       "image_filename": "babok-005.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "紙の受付と新しい案内窓口の間で悩む職員を見つめる馬木まき。16:9、映画ロゴなし。"
     },
     {
@@ -55,10 +55,10 @@
       "learning_theme": "ソリューションはITシステムだけではありません。人・業務・技術・制度を組み合わせ、代替案を比較する方法を学びます。",
       "image_title": "【BABOK】ソリューションとは？人・業務・技術を組み合わせて考える｜魔法だけが解決策ではありません！【006】",
       "image_filename": "babok-006.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "魔法だけが解決策ではありません！を象徴する王国の窓口と青いランプの精、馬木まき。16:9、映画ロゴなし。"
     },
     {
