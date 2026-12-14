@@ -787,10 +787,10 @@
       "learning_theme": "6エリア統合、CASE-02",
       "image_title": "【BABOK】BABOK六つの知識エリア総合演習｜独立ケースで分析を統合する｜馬木まき、最後の願いを分析する！【067】",
       "image_filename": "babok-067.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "馬木まき、最後の願いを分析する！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
