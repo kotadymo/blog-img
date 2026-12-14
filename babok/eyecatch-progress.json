@@ -511,10 +511,10 @@
       "learning_theme": "10.9 ビジネスルール分析、10.17 意思決定モデリング",
       "image_title": "【BABOK】ビジネスルール分析｜規則・手順・決定表・例外を整理する｜王国の法律は変えられますか？【044】",
       "image_filename": "babok-044.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国の法律は変えられますか？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
@@ -523,10 +523,10 @@
       "learning_theme": "10.41 スコープモデリング、新ECBA 6.3",
       "image_title": "【BABOK】スコープモデリング｜境界・対象内外・外部接点を明確にする｜どこまでが魔法の対象ですか？【045】",
       "image_filename": "babok-045.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "どこまでが魔法の対象ですか？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
