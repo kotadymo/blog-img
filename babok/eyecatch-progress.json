@@ -487,10 +487,10 @@
       "learning_theme": "10.34 プロセス分析、10.35 プロセスモデリング、能力7 視覚的思考",
       "image_title": "【BABOK】プロセス分析とモデリング｜現状・将来の業務フローを比較する｜王国の仕組みを図にしよう【042】",
       "image_filename": "babok-042.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国の仕組みを図にしようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
