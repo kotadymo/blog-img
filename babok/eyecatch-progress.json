@@ -115,10 +115,10 @@
       "learning_theme": "BABOK 3.1、技法10.19、能力11・17、新ECBA 3.2",
       "image_title": "【BABOK】BAアプローチの計画｜予測型・適応型と見積り｜まずは王国の分析計画を立てよう！【011】",
       "image_filename": "babok-011.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
-      "regeneration_count": 0,
-      "github_status": "not_committed",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
+      "regeneration_count": 1,
+      "github_status": "included_in_commit",
       "cover_idea": "王宮の会議予定と市場調査の計画を大きな巻物に描く馬木まき。16:9、映画ロゴなし。"
     },
     {
@@ -151,10 +151,10 @@
       "learning_theme": "3.4、10.23、能力27",
       "image_title": "【BABOK】BA情報管理計画｜版管理・アクセス権・用語集｜願い事の記録が見つかりません！【014】",
       "image_filename": "babok-014.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "願い事の記録が見つかりません！を象徴する王宮の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
