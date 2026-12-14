@@ -571,10 +571,10 @@
       "learning_theme": "10.22 機能分解、10.44 状態モデリング、英語版ECBA活動 6.4",
       "image_title": "【BABOK】要求アーキテクチャ｜機能分解・状態モデル・依存関係｜願い同士のつながりを整理しよう【049】",
       "image_filename": "babok-049.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "願い同士のつながりを整理しようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
