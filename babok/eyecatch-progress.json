@@ -607,10 +607,10 @@
       "learning_theme": "7.6、10.16 意思決定分析、能力2 意思決定、英語版ECBA活動 6.2",
       "image_title": "【BABOK】デザイン選択肢の評価と推奨｜重み・感度・実現可能性｜どの方法が一番価値を生む？【052】",
       "image_filename": "babok-052.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
-      "regeneration_count": 0,
-      "github_status": "not_committed",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
+      "regeneration_count": 1,
+      "github_status": "included_in_commit",
       "cover_idea": "どの方法が一番価値を生む？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
@@ -631,10 +631,10 @@
       "learning_theme": "8.1、10.3 バランススコアカード、10.28 指標とKPI、英語版ECBA活動 1.4・8.4",
       "image_title": "【BABOK】性能測定とKPI｜分母・期間・基準値・バランススコアカード｜願いは本当にかなったの？【054】",
       "image_filename": "babok-054.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "願いは本当にかなったの？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
