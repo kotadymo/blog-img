@@ -643,10 +643,10 @@
       "learning_theme": "8.2、英語版ECBA活動 4.3",
       "image_title": "【BABOK】ソリューション性能分析｜傾向・層別・データ信頼性・目標差｜数字は良いのに不満が多い！【055】",
       "image_filename": "babok-055.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "数字は良いのに不満が多い！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
