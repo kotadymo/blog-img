@@ -403,10 +403,10 @@
       "learning_theme": "6.2、新ECBA 8.1",
       "image_title": "【BABOK】将来状態の定義｜目標・成果・範囲・価値仮説｜どんな王国を目指すのですか？【035】",
       "image_filename": "babok-035.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "どんな王国を目指すのですか？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
