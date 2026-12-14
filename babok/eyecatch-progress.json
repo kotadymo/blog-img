@@ -751,10 +751,10 @@
       "learning_theme": "10.14 データマイニング",
       "image_title": "【BABOK】ビジネスインテリジェンス｜データ品質・探索・検証・意思決定｜王国のデータから未来を考える【064】",
       "image_filename": "babok-064.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国のデータから未来を考えるを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
