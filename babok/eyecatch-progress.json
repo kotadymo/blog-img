@@ -799,10 +799,10 @@
       "learning_theme": "新ECBA 9領域、BACCM、従来4知識エリアとの比較",
       "image_title": "【BABOK】ECBA状況判断問題｜新9領域・BACCM・誤答パターン｜ECBAの状況判断問題に挑戦！【068】",
       "image_filename": "babok-068.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "ECBAの状況判断問題に挑戦！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
