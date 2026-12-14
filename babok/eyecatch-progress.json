@@ -139,10 +139,10 @@
       "learning_theme": "3.3、10.39、能力8 倫理",
       "image_title": "【BABOK】BAガバナンス計画｜意思決定権・要求変更・倫理｜誰が願いを承認するの？【013】",
       "image_filename": "babok-013.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "誰が願いを承認するの？を象徴する王宮の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
