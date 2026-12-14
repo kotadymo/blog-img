@@ -667,10 +667,10 @@
       "learning_theme": "8.4、英語版ECBA活動 8.2",
       "image_title": "【BABOK】エンタープライズ限界｜組織構造・文化・能力・環境の障害｜王国の仕組みが改善を妨げる？【057】",
       "image_filename": "babok-057.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国の仕組みが改善を妨げる？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
@@ -679,10 +679,10 @@
       "learning_theme": "8.5、能力26 教育、英語版ECBA活動 4.4",
       "image_title": "【BABOK】価値向上行動の提案｜改善・置換・廃止・教育の効果測定｜もっと価値を生み出すために【058】",
       "image_filename": "babok-058.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "もっと価値を生み出すためにを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
