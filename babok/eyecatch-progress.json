@@ -331,10 +331,10 @@
       "learning_theme": "5.5、能力9 個人の説明責任",
       "image_title": "【BABOK】要求承認｜承認者・ベースライン・反対意見の管理｜その願い、誰が認めたんですか？【029】",
       "image_filename": "babok-029.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "その願い、誰が認めたんですか？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
