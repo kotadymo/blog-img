@@ -295,10 +295,10 @@
       "learning_theme": "5.2、10.26 項目追跡",
       "image_title": "【BABOK】要求維持｜属性・状態・版・再利用を管理する｜願い事の一覧を管理しよう【026】",
       "image_filename": "babok-026.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "願い事の一覧を管理しようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
