@@ -199,10 +199,10 @@
       "learning_theme": "4.2、10.25 インタビュー、能力18・19・21、新ECBA 5.1",
       "image_title": "【BABOK】引き出し実施とインタビュー｜質問・傾聴・追問｜本音を聞き出すにはどうする？【018】",
       "image_filename": "babok-018.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "本音を聞き出すにはどうする？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
