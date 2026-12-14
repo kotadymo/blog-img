@@ -691,10 +691,10 @@
       "learning_theme": "8.1〜8.5統合、英語版ECBA活動 5.3",
       "image_title": "【BABOK】ソリューション評価総合演習｜測定・分析・限界・価値向上｜魔法の効果を検証しよう！【059】",
       "image_filename": "babok-059.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "魔法の効果を検証しよう！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
