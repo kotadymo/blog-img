@@ -355,10 +355,10 @@
       "learning_theme": "5.1〜5.5の統合、RTM-01 v2",
       "image_title": "【BABOK】要求トレース総合演習｜ニーズ・設計・テスト・KPIを結ぶ｜願いから結果まで追跡しよう【031】",
       "image_filename": "babok-031.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "願いから結果まで追跡しようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
