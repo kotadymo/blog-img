@@ -547,10 +547,10 @@
       "learning_theme": "7.2、10.1 受入・評価基準",
       "image_title": "【BABOK】要求検証｜品質特性・受入条件・測定可能性を確認する｜願いの書き方に問題があります！【047】",
       "image_filename": "babok-047.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
-      "regeneration_count": 0,
-      "github_status": "not_committed",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
+      "regeneration_count": 1,
+      "github_status": "included_in_commit",
       "cover_idea": "願いの書き方に問題があります！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
