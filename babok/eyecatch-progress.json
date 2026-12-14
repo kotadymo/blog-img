@@ -463,10 +463,10 @@
       "learning_theme": "7.1、10.11 概念モデリング、能力6 概念的思考、新ECBA 3.4",
       "image_title": "【BABOK】要求の仕様化とモデリング｜概念モデルで曖昧さを減らす｜願いを正確な要求に書き換えよう！【040】",
       "image_filename": "babok-040.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "願いを正確な要求に書き換えよう！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
@@ -475,10 +475,10 @@
       "learning_theme": "7.1、10.30 非機能要求分析",
       "image_title": "【BABOK】要求分類｜ビジネス・ステークホルダー・ソリューション・移行要求｜その要求は何種類ありますか？【041】",
       "image_filename": "babok-041.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "その要求は何種類ありますか？を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
