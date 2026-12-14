@@ -703,10 +703,10 @@
       "learning_theme": "新ECBA 2.4、基礎コンピテンシー思考能力",
       "image_title": "【BABOK】分析的思考と問題解決｜思考能力を状況に応じて使い分ける｜魔法よりも考える力が必要です！【060】",
       "image_filename": "babok-060.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "魔法よりも考える力が必要です！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
@@ -715,10 +715,10 @@
       "learning_theme": "行動特性5・ビジネス知識5、能力9・10、倫理",
       "image_title": "【BABOK】行動特性とビジネス知識｜倫理・信頼性・組織理解｜信頼される分析担当者になろう【061】",
       "image_filename": "babok-061.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "信頼される分析担当者になろうを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
