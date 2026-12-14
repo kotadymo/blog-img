@@ -727,10 +727,10 @@
       "learning_theme": "コミュニケーション4・対人5・ツール3",
       "image_title": "【BABOK】コミュニケーション・対人スキル・ツール能力の実践｜王国のみんなを味方にしよう【062】",
       "image_filename": "babok-062.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国のみんなを味方にしようを象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
