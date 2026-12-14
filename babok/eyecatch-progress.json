@@ -79,10 +79,10 @@
       "learning_theme": "金銭だけでは測れない価値とは？ 時間、公平性、成果と便益の関係を王国の窓口改善から学びます。",
       "image_title": "【BABOK】価値とは？利益・時間・公平性から改善効果を考える｜黄金より大切なものは何ですか？【008】",
       "image_filename": "babok-008.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "黄金より大切なものは何ですか？を象徴する王国の窓口と青いランプの精、馬木まき。16:9、映画ロゴなし。"
     },
     {
@@ -91,10 +91,10 @@
       "learning_theme": "BACCM Context、能力14 業界知識、新ECBA 3.3",
       "image_title": "【BABOK】コンテキストとは？業界知識・制約・前提を理解する｜王国によって常識が違う！【009】",
       "image_filename": "babok-009.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "遠くの砂漠の村と王宮の地図を広げ、村人の事情を聞く馬木まき。16:9、映画ロゴなし。"
     },
     {
