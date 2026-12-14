@@ -1,6 +1,18 @@
 {
-  "target_count": 69,
+  "target_count": 70,
   "items": [
+    {
+      "article_number": "001",
+      "article_file": "001-babok-introduction.html",
+      "learning_theme": "BA/BABOK概要",
+      "image_title": "BABOKとは？",
+      "image_filename": "babok-001.png",
+      "generation_status": "generated_from_attached_master",
+      "quality_check": "visual_checked_pass",
+      "regeneration_count": 0,
+      "github_status": "included_in_commit",
+      "cover_idea": "第001話の添付デザインマスターを踏襲"
+    },
     {
       "article_number": "002",
       "article_file": "002-babok-ba-purpose.html",
