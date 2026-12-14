@@ -175,10 +175,10 @@
       "learning_theme": "10.32 組織モデリング、能力15 組織知識、新ECBA 3.1",
       "image_title": "【BABOK】組織モデルで役割と権限を整理する｜王国の分析チームを結成します！【016】",
       "image_filename": "babok-016.png",
-      "generation_status": "pending",
-      "quality_check": "not_checked",
+      "generation_status": "generated_reviewed",
+      "quality_check": "visual_checked_pass",
       "regeneration_count": 0,
-      "github_status": "not_committed",
+      "github_status": "included_in_commit",
       "cover_idea": "王国の分析チームを結成します！を象徴する王国の場面、馬木まきと白ひげの青いランプの精。16:9、映画ロゴなし。"
     },
     {
