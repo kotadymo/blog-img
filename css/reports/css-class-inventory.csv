@@ -1,0 +1,68 @@
+﻿class_name,series,article_count,index_count,document_count,element_count,common_css_defined,classification,action
+babok-article-title,babok,0,1,1,71,NO,management or JavaScript,Preserve; check script/editor dependency
+babok-list-item,babok,0,1,1,70,NO,management or JavaScript,Preserve; check script/editor dependency
+babok-series-article,babok,70,0,70,70,YES,common CSS,Keep under target wrapper scope
+babok-series-index,babok,0,1,1,1,YES,common CSS,Keep under target wrapper scope
+cissp-article-title,cissp,0,1,1,70,NO,management or JavaScript,Preserve; check script/editor dependency
+cissp-concept-diagram,cissp,11,0,11,11,NO,semantic modifier or specialized content,Base scoped rules cover rendering; preserve the semantic hook
+cissp-series-article,cissp,70,0,70,70,YES,common CSS,Keep under target wrapper scope
+cissp-series-eyecatch,cissp,0,1,1,1,NO,semantic/editorial class,Preserve; add styling only when required by rendering
+cissp-series-index,cissp,0,1,1,1,YES,common CSS,Keep under target wrapper scope
+dialogue,babok;cissp;dmbok;togaf,269,0,269,537,YES,common CSS,Keep under target wrapper scope
+dialogue-avatar,babok;cissp;dmbok;togaf,269,0,269,2659,YES,common CSS,Keep under target wrapper scope
+dialogue-avatar--ai,cissp,69,0,69,342,NO,semantic modifier or specialized content,Base scoped rules cover rendering; preserve the semantic hook
+dialogue-avatar--fallback,togaf,8,0,8,8,YES,common CSS,Keep under target wrapper scope
+dialogue-avatar--maki,cissp,69,0,69,366,NO,semantic modifier or specialized content,Base scoped rules cover rendering; preserve the semantic hook
+dialogue-bubble,babok;cissp;dmbok;togaf,269,0,269,2659,YES,common CSS,Keep under target wrapper scope
+dialogue-line,babok;cissp;dmbok;togaf,269,0,269,2659,YES,common CSS,Keep under target wrapper scope
+dialogue-line--ai,babok;cissp;dmbok;togaf,269,0,269,1238,YES,common CSS,Keep under target wrapper scope
+dialogue-line--guest,dmbok;togaf,9,0,9,10,YES,common CSS,Keep under target wrapper scope
+dialogue-line--maki,babok;cissp;dmbok;togaf,269,0,269,1411,YES,common CSS,Keep under target wrapper scope
+dialogue-message,babok;cissp;dmbok;togaf,268,0,268,2656,YES,common CSS,Keep under target wrapper scope
+dialogue-speaker,togaf,60,0,60,664,YES,common CSS,Keep under target wrapper scope
+dmbok-article-title,dmbok,0,1,1,70,NO,management or JavaScript,Preserve; check script/editor dependency
+dmbok-list-item,dmbok,0,1,1,70,NO,management or JavaScript,Preserve; check script/editor dependency
+dmbok-series-article,dmbok,70,0,70,70,YES,common CSS,Keep under target wrapper scope
+dmbok-series-index,dmbok,0,1,1,1,YES,common CSS,Keep under target wrapper scope
+mock-question,babok;cissp,2,0,2,150,NO,semantic modifier or specialized content,Base scoped rules cover rendering; preserve the semantic hook
+quiz-answer,togaf,60,0,60,222,YES,common CSS,Keep under target wrapper scope
+quiz-options,togaf,60,0,60,222,YES,common CSS,Keep under target wrapper scope
+quiz-question,togaf,60,0,60,222,YES,common CSS,Keep under target wrapper scope
+quiz-reasons,togaf,60,0,60,222,YES,common CSS,Keep under target wrapper scope
+separator,babok;cissp;dmbok;togaf,270,3,273,273,NO,Blogger theme,Preserve; theme owns styling
+series-eyecatch,cissp,70,0,70,70,NO,semantic modifier or specialized content,Base scoped rules cover rendering; preserve the semantic hook
+series-index,babok;cissp;dmbok;togaf,0,4,4,4,YES,common CSS,Keep under target wrapper scope
+si-article-body,babok;cissp;dmbok;togaf,0,4,4,270,YES,common CSS,Keep under target wrapper scope
+si-article-description,babok;dmbok;togaf,0,3,3,200,YES,common CSS,Keep under target wrapper scope
+si-article-layout,babok;cissp;dmbok;togaf,0,4,4,270,YES,common CSS,Keep under target wrapper scope
+si-article-list,babok;cissp;dmbok;togaf,0,4,4,42,YES,common CSS,Keep under target wrapper scope
+si-article-number,babok;cissp;dmbok;togaf,0,4,4,270,YES,common CSS,Keep under target wrapper scope
+si-article-row,babok;cissp;dmbok;togaf,0,4,4,270,YES,common CSS,Keep under target wrapper scope
+si-back,cissp;dmbok;togaf,0,3,3,33,YES,common CSS,Keep under target wrapper scope
+si-character,babok;dmbok;togaf,0,3,3,6,YES,common CSS,Keep under target wrapper scope
+si-character-body,babok;dmbok;togaf,0,3,3,6,YES,common CSS,Keep under target wrapper scope
+si-character-description,babok;dmbok;togaf,0,3,3,6,YES,common CSS,Keep under target wrapper scope
+si-character-name,babok;dmbok;togaf,0,3,3,6,YES,common CSS,Keep under target wrapper scope
+si-character-role,babok;dmbok;togaf,0,3,3,9,YES,common CSS,Keep under target wrapper scope
+si-cover,babok;cissp;dmbok;togaf,0,4,4,4,YES,common CSS,Keep under target wrapper scope
+si-hero,babok;cissp;dmbok;togaf,0,4,4,4,YES,common CSS,Keep under target wrapper scope
+si-intro,babok;cissp;dmbok,0,3,3,3,YES,common CSS,Keep under target wrapper scope
+si-kicker,babok,0,1,1,1,YES,common CSS,Keep under target wrapper scope
+si-notice,babok;dmbok;togaf,0,3,3,3,YES,common CSS,Keep under target wrapper scope
+si-panel,babok;cissp;dmbok;togaf,0,4,4,11,YES,common CSS,Keep under target wrapper scope
+si-panel-soft,dmbok,0,1,1,1,YES,common CSS,Keep under target wrapper scope
+si-part,babok;cissp;dmbok;togaf,0,4,4,43,YES,common CSS,Keep under target wrapper scope
+si-part-meta,babok,0,1,1,9,YES,common CSS,Keep under target wrapper scope
+si-small,babok;cissp;dmbok;togaf,0,4,4,17,YES,common CSS,Keep under target wrapper scope
+si-stat,dmbok,0,1,1,3,YES,common CSS,Keep under target wrapper scope
+si-stats,dmbok,0,1,1,1,YES,common CSS,Keep under target wrapper scope
+si-subtitle,babok;cissp;dmbok;togaf,0,4,4,4,YES,common CSS,Keep under target wrapper scope
+source-list,togaf,60,0,60,60,YES,common CSS,Keep under target wrapper scope
+table-scroll,babok;cissp;dmbok;togaf,270,0,270,463,YES,common CSS,Keep under target wrapper scope
+togaf-article-title,togaf,0,1,1,60,NO,management or JavaScript,Preserve; check script/editor dependency
+togaf-figure,togaf,48,0,48,48,YES,common CSS,Keep under target wrapper scope
+togaf-flow,togaf,47,0,47,47,YES,common CSS,Keep under target wrapper scope
+togaf-list-item,togaf,0,1,1,60,NO,management or JavaScript,Preserve; check script/editor dependency
+togaf-note,togaf,60,0,60,60,YES,common CSS,Keep under target wrapper scope
+togaf-series-article,togaf,60,0,60,60,YES,common CSS,Keep under target wrapper scope
+togaf-series-index,togaf,0,1,1,1,YES,common CSS,Keep under target wrapper scope

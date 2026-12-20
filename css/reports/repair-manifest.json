@@ -1,0 +1,90 @@
+{
+  "css_sync_series": [
+    "babok",
+    "dmbok",
+    "cissp",
+    "togaf"
+  ],
+  "start_commits": {
+    "blog-img": "7706634fbcf6d64dc5af4599b959be7a6f92ce91",
+    "babok-zine": "ab7e504ba2208744799b2f332701af3f13edc12c",
+    "dmbok-zine": "c11b0870f5049c4694cf47a4150fd9f5c6b53763",
+    "cissp-zine": "b491cf33421602c416ccbf31920b49b92d13e588",
+    "togaf-zine": "794e131ab31e56e971de1e77b4b924bce0401f90"
+  },
+  "css_hashes": {
+    "starting_common_css_sha256": "69d6610685e2ce12fb2f7c99b9e86356fd58d9a6fa230012591c7db1c1ba805e2",
+    "starting_series_copy_sha256": "e3e2c1220d3cac2712a66d16a95266c63cad00825009e4f0d6259d0b9303e6e7",
+    "final_common_css_sha256": "b1b04446cc1902cee56641a8febb3ae40c10231a5f0c8cf258fa6a5c597fab00"
+  },
+  "repairs": [
+    {
+      "scope": "shared CSS",
+      "changes": [
+        "Scoped all series-index selectors to the four BABOK, DMBOK, CISSP, and TOGAF root classes.",
+        "Added responsive height:auto to non-avatar article images and SVG to preserve intrinsic aspect ratios.",
+        "Overrode low-contrast Blogger link green within article wrappers and added readable dark-scheme article text, heading, and link colors."
+      ],
+      "sync_copies": 4
+    },
+    {
+      "scope": "DMBOK table wrappers",
+      "converted_to_table_scroll": 163,
+      "articles_touched": 70,
+      "text_or_quiz_content_changed": false
+    },
+    {
+      "scope": "DMBOK icon URLs",
+      "broken_unique_urls": 2,
+      "references_corrected": 757,
+      "relative_asset_path_references_corrected": 1,
+      "files_touched": 76,
+      "replacement_assets": [
+        "https://raw.githubusercontent.com/kotadymo/blog-img/main/dmbok/icon/icon-maki.webp",
+        "https://raw.githubusercontent.com/kotadymo/blog-img/main/dmbok/icon/icon-ai.webp"
+      ]
+    }
+  ],
+  "content_integrity": {
+    "article_files_checked": 270,
+    "visible_text_unchanged": 270,
+    "management_comments_unchanged": 270,
+    "quiz_text_and_nonvisual_attributes_unchanged": 270,
+    "other_nonvisual_attributes_unchanged": 270,
+    "allowed_changes": [
+      "DMBOK table container class/style only",
+      "DMBOK icon img src values corrected from 404 PNG paths to existing WebP paths"
+    ]
+  },
+  "final_common_css_sha256": "b1b04446cc1902cee56641a8febb3ae40c10231a5f0c8cf258fa6a5c597fab00",
+  "browser_validation": {
+    "engine": "Chromium 156.0.8078.79",
+    "pages": 276,
+    "cases": 4416,
+    "pass": 4416,
+    "fail": 0,
+    "widths": [
+      320,
+      375,
+      390,
+      600,
+      601,
+      768,
+      1024,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "screenshots": 58,
+    "missing_local_assets": 0,
+    "minimum_contrast_ratio": "4.58:1"
+  },
+  "scope_limits": {
+    "live_blogger_target_pages": "NOT_TESTED; zero matching target posts found in 150 fetched feed entries",
+    "firefox": "UNAVAILABLE",
+    "webkit": "UNAVAILABLE",
+    "non_target_repositories_modified": false
+  }
+}

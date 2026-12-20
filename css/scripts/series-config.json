@@ -1,0 +1,36 @@
+{
+  "series": {
+    "babok": {
+      "repo": "babok-zine",
+      "episodes": 70,
+      "article_class": "babok-series-article",
+      "index_class": "babok-series-index",
+      "index_file": "babok-series-index.html",
+      "image_prefix": "babok"
+    },
+    "dmbok": {
+      "repo": "dmbok-zine",
+      "episodes": 70,
+      "article_class": "dmbok-series-article",
+      "index_class": "dmbok-series-index",
+      "index_file": "dmbok-series-index.html",
+      "image_prefix": "dmbok"
+    },
+    "cissp": {
+      "repo": "cissp-zine",
+      "episodes": 70,
+      "article_class": "cissp-series-article",
+      "index_class": "cissp-series-index",
+      "index_file": "cissp-series-index.html",
+      "image_prefix": "cissp"
+    },
+    "togaf": {
+      "repo": "togaf-zine",
+      "episodes": 60,
+      "article_class": "togaf-series-article",
+      "index_class": "togaf-series-index",
+      "index_file": "togaf-series-index.html",
+      "image_prefix": "togaf"
+    }
+  }
+}
